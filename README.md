@@ -8,7 +8,7 @@ Steam 版「Fallout」シリーズのうち、日本語版のない作品を日�
 
 | 作品 | ダウンロード | ソース |
 |---|---|---|
-| Fallout Tactics: Brotherhood of Steel | [tactics-v1.0](https://github.com/higesho/fallout-ja/releases/tag/tactics-v1.0) の `FalloutTactics_JP.zip` | `src/tactics/` |
+| Fallout Tactics: Brotherhood of Steel | [tactics-v1.1](https://github.com/higesho/fallout-ja/releases/tag/tactics-v1.1) の `FalloutTactics_JP.zip` | `src/tactics/` |
 | Fallout Shelter | [shelter-v1.0](https://github.com/higesho/fallout-ja/releases/tag/shelter-v1.0) の `FalloutShelter_JP.zip` | `src/shelter/` |
 
 ## 入れ方
@@ -25,6 +25,6 @@ Steam 版「Fallout」シリーズのうち、日本語版のない作品を日�
 
 ## クレジット・権利
 
-- Fallout Tactics の日本語の表示に、東雲フォント（パブリックドメイン）と美咲フォント（Copyright (C) 2002-2021 Num Kadoma）を使っています。
+- Fallout Tactics の日本語の表示に、東雲フォント（パブリックドメイン）と美咲フォント（Copyright (C) 2002-2021 Num Kadoma）を使っています。ムービーの字幕には BIZ UDPゴシック（Copyright 2022 The BIZ UDGothic Project Authors、SIL Open Font License 1.1）を使っています。
 - Fallout Tactics の用語は「Fallout Tactics 日本語化 wiki」（https://seesaawiki.jp/fotacticsjp/）の表記を参考にしました。
 - Fallout は Bethesda Softworks LLC の商標です。ゲームの画像・文章の権利は原作の権利者にあります。

@@ -14,4 +14,4 @@ if "%1"=="test" (
 )
 if not exist %O% mkdir %O%
 rc /nologo /fo %O%\fotjp.res fotjp.rc || exit /b 1
-cl /nologo /utf-8 /O2 /MT /W3 /LD /D_CRT_SECURE_NO_WARNINGS %DEF% /Fo%O%\ proxy.c main.c vfs.c text.c font.c wrap.c names.c %EXTRA% %O%\fotjp.res /Fe%OUT% /link /DEF:dsound.def kernel32.lib user32.lib gdi32.lib || exit /b 1
+cl /nologo /utf-8 /O2 /MT /W3 /I..\build /LD /D_CRT_SECURE_NO_WARNINGS %DEF% /Fo%O%\ proxy.c main.c vfs.c text.c font.c wrap.c names.c moviesub.c %EXTRA% %O%\fotjp.res /Fe%OUT% /link /DEF:dsound.def kernel32.lib user32.lib gdi32.lib || exit /b 1

@@ -104,6 +104,7 @@ BOOL WINAPI DllMain(HINSTANCE h, DWORD r, LPVOID p)
         font_init();
         wrap_init();
         names_init();
+        moviesub_init();
 #ifdef FOTJP_TEST
         test_init();
 #endif

@@ -18,6 +18,7 @@ void text_init(void);
 void font_init(void);
 void wrap_init(void);
 void names_init(void);
+void moviesub_init(void);
 void vfs_init(void);
 int vfs_has_font(const char *stem);
 #ifdef FOTJP_TEST

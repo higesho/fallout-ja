@@ -1,10 +1,11 @@
 #include <winver.h>
 
 1 RCDATA "..\\build\\data.bin"
+101 RCDATA "..\\build\\subfont.ttf"
 
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION 1,0,0,0
- PRODUCTVERSION 1,0,0,0
+ FILEVERSION 1,1,0,0
+ PRODUCTVERSION 1,1,0,0
  FILEFLAGSMASK 0x3fL
  FILEFLAGS 0x0L
  FILEOS VOS_NT_WINDOWS32
@@ -17,12 +18,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "higesho"
             VALUE "FileDescription", "Fallout Tactics Japanese patch"
-            VALUE "FileVersion", "1.0.0.0"
+            VALUE "FileVersion", "1.1.0.0"
             VALUE "InternalName", "dsound"
             VALUE "LegalCopyright", "higesho (MIT License)"
             VALUE "OriginalFilename", "dsound.dll"
             VALUE "ProductName", "Fallout Tactics JP"
-            VALUE "ProductVersion", "1.0.0.0"
+            VALUE "ProductVersion", "1.1.0.0"
             VALUE "Comments", "https://higesho.github.io/fallout-ja/tactics/"
         END
     END
